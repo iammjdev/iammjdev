@@ -28,28 +28,30 @@
 
 <br/>
 
-<table>
-  <tr>
-    <td width="33%" align="center" valign="top">
-      <sub>◈ &nbsp; I N T E R F A C E</sub><br/><br/>
-      <strong>Real-Time Frontends</strong><br/>
-      <sub>Next.js · React · TypeScript</sub><br/>
-      <sub>SSE · Zustand · Tailwind CSS</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <sub>◈ &nbsp; E N G I N E</sub><br/><br/>
-      <strong>Distributed Backends</strong><br/>
-      <sub>Go (Fiber) · gRPC · Temporal</sub><br/>
-      <sub>Microservices · Saga · Event-Driven</sub>
-    </td>
-    <td width="33%" align="center" valign="top">
-      <sub>◈ &nbsp; F A B R I C</sub><br/><br/>
-      <strong>Data &amp; Cloud</strong><br/>
-      <sub>PostgreSQL · Redis · Kafka · NATS</sub><br/>
-      <sub>Docker · OpenTelemetry · CI/CD</sub>
-    </td>
-  </tr>
-</table>
+<div align="center">
+  <table>
+    <tr>
+      <td width="33%" align="center" valign="top">
+        <sub>◈ &nbsp; I N T E R F A C E</sub><br/><br/>
+        <strong>Real-Time Frontends</strong><br/>
+        <sub>Next.js · React · TypeScript</sub><br/>
+        <sub>SSE · Zustand · Tailwind CSS</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <sub>◈ &nbsp; E N G I N E</sub><br/><br/>
+        <strong>Distributed Backends</strong><br/>
+        <sub>Go (Fiber) · gRPC · Temporal</sub><br/>
+        <sub>Microservices · Saga · Event-Driven</sub>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <sub>◈ &nbsp; F A B R I C</sub><br/><br/>
+        <strong>Data &amp; Cloud</strong><br/>
+        <sub>PostgreSQL · Redis · Kafka · NATS</sub><br/>
+        <sub>Docker · OpenTelemetry · CI/CD</sub>
+      </td>
+    </tr>
+  </table>
+</div>
 
 <br/>
 
